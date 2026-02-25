@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Черный Квадрат | Премиальная кофейня</title>
+    <!-- Шрифты Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="/" class="logo" aria-label="На главную">
+                <span class="logo__icon">■</span>
+                <span class="logo__text">ЧЕРНЫЙ КВАДРАТ</span>
+            </a>
+            <nav class="nav" aria-label="Основное меню">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#hero" class="nav__link">Главная</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+                    <li class="nav__item"><a href="#menu" class="nav__link">Меню</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Герой (Hero) секция -->
+        <section id="hero" class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        <span class="hero__title--thin">Искусство</span>
+                        <span class="hero__title--bold">Черного<br>Квадрата</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Кофе, рожденный на стыке минимализма и совершенного вкуса. Эксклюзивные сорта и авторская обжарка.
+                    </p>
+                    <div class="hero__actions">
+                        <!-- Кнопка "Забронировать столик" открывает модальное окно с формой -->
+                        <button class="btn btn--primary" id="book-table-btn">Забронировать столик</button>
+                        <!-- Кнопка "Изучить меню" скроллит к меню -->
+                        <a href="#menu" class="btn btn--secondary">Изучить меню</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "О нас" -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section__title">Искусство в каждой чашке</h2>
+                <div class="about__content">
+                    <p class="about__text">В самом сердце города, за черной дверью без вывески, скрывается пространство абсолютного кофейного минимализма. Мы обжариваем зерна малыми партиями и подаем кофе в черной посуде ручной работы, чтобы ничто не отвлекало от главного — вкуса.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция с карточками меню -->
+        <section id="menu" class="section menu">
+            <div class="container">
+                <h2 class="section__title">Избранное от бариста</h2>
+                <div class="menu__grid" id="card-grid">
+                    <!-- Карточка 1 -->
+                    <article class="menu__card card">
+                        <div class="card__icon">☕</div>
+                        <h3 class="card__title">Эспрессо "Малевич"</h3>
+                        <p class="card__description">Интенсивный купаж Эфиопии и Бразилии с нотами темного шоколада и вишни</p>
+                        <!-- Кнопка "Заказать" в каждой карточке -->
+                        <button class="btn card__btn order-btn" data-product="Эспрессо Малевич">Заказать</button>
+                    </article>
+                    <!-- Карточка 2 -->
+                    <article class="menu__card card">
+                        <div class="card__icon">🥛</div>
+                        <h3 class="card__title">Капучино "Супрематизм"</h3>
+                        <p class="card__description">Идеальный баланс эспрессо и молочной пенки, украшенный золотым квадратом</p>
+                        <button class="btn card__btn order-btn" data-product="Капучино Супрематизм">Заказать</button>
+                    </article>
+                    <!-- Карточка 3 -->
+                    <article class="menu__card card">
+                        <div class="card__icon">🧊</div>
+                        <h3 class="card__title">Айс-латте "Квадрат"</h3>
+                        <p class="card__description">Холодный кофе с молоком и ванильным сиропом домашнего приготовления</p>
+                        <button class="btn card__btn order-btn" data-product="Айс-латте Квадрат">Заказать</button>
+                    </article>
+                    <!-- Карточка 4 -->
+                    <article class="menu__card card">
+                        <div class="card__icon">🍰</div>
+                        <h3 class="card__title">Чизкейк "Философия"</h3>
+                        <p class="card__description">Нежный кремчиз на песочной основе с малиновым кули</p>
+                        <button class="btn card__btn order-btn" data-product="Чизкейк Философия">Заказать</button>
+                    </article>
+                    <!-- Карточка 5 -->
+                    <article class="menu__card card">
+                        <div class="card__icon">🍫</div>
+                        <h3 class="card__title">Горячий шоколад "Авангард"</h3>
+                        <p class="card__description">Бельгийский шоколад с морской солью и перцем чили</p>
+                        <button class="btn card__btn order-btn" data-product="Горячий шоколад Авангард">Заказать</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция контактов (оставляем для обратной связи) -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section__title">Свяжитесь с нами</h2>
+                <div class="contact__wrapper">
+                    <div class="contact__info">
+                        <h3 class="contact__subtitle">Мы всегда на связи</h3>
+                        <p class="contact__text">📍 Москва, ул. Тверская, 15</p>
+                        <p class="contact__text">📞 +7 (999) 123-45-67</p>
+                        <p class="contact__text">✉️ info@blacksquare.ru</p>
+                        <p class="contact__text">🕒 Ежедневно: 9:00 - 23:00</p>
+                        <button class="btn contact__btn" id="contact-btn">Написать нам</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- МОДАЛЬНОЕ ОКНО С ФОРМОЙ FORMSPREE -->
+    <div class="modal" id="formspree-modal">
+        <div class="modal__overlay" id="modal-overlay"></div>
+        <div class="modal__container">
+            <button class="modal__close" id="modal-close">×</button>
+            <div class="modal__content">
+                <h3 class="modal__title" id="modal-title">Забронировать столик</h3>
+                
+                <!-- ФОРМА FORMSPREE - вставлена по вашему запросу -->
+                <form
+                    action="https://formspree.io/f/mzdajdzr"
+                    method="POST"
+                    class="modal__form"
+                    id="formspree-form"
+                >
+                    <!-- Скрытое поле для типа заявки (бронь или заказ) -->
+                    <input type="hidden" name="request_type" id="request-type" value="booking">
+                    
+                    <!-- Скрытое поле для выбранного продукта (если из карточки) -->
+                    <input type="hidden" name="product" id="selected-product" value="">
+                    
+                    <div class="form__group">
+                        <label for="name" class="form__label">Ваше имя *</label>
+                        <input type="text" class="form__input" id="modal-name" name="name" required placeholder="Иван Иванов">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="email" class="form__label">Ваш email *</label>
+                        <!-- Первое поле email из формы Formspree (должно называться email) -->
+                        <input type="email" class="form__input" id="modal-email" name="email" required placeholder="ivan@example.com">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="phone" class="form__label">Телефон *</label>
+                        <input type="tel" class="form__input" id="modal-phone" name="phone" required placeholder="+7 (999) 123-45-67">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="date" class="form__label">Дата и время</label>
+                        <input type="datetime-local" class="form__input" id="modal-date" name="date">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="guests" class="form__label">Количество гостей</label>
+                        <select class="form__input" id="modal-guests" name="guests">
+                            <option value="1">1 гость</option>
+                            <option value="2" selected>2 гостя</option>
+                            <option value="3">3 гостя</option>
+                            <option value="4">4 гостя</option>
+                            <option value="5">5+ гостей</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="message" class="form__label">Сообщение или пожелания</label>
+                        <!-- Поле message из формы Formspree -->
+                        <textarea class="form__textarea" id="modal-message" name="message" rows="3" placeholder="Особые пожелания..."></textarea>
+                    </div>
+                    
+                    <!-- Кнопка отправки Formspree -->
+                    <button type="submit" class="btn modal__btn">Отправить</button>
+                    <div class="form__status" id="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <p class="footer__copy">© 2025 Черный Квадрат. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Подключение скрипта -->
+    <script src="script.js"></script>
+  
+</body>
+</html><!DOCTYPE html>
